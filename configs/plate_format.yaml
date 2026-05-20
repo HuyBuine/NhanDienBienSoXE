@@ -1,0 +1,10 @@
+province_code:
+  min: 10
+  max: 99
+
+series:
+  max_length: 2
+
+digits:
+  min: 4
+  max: 6

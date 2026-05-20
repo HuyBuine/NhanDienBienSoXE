@@ -1,0 +1,3 @@
+# Use LF on all platforms (Linux deployment)
+* text=auto eol=lf
+*.pt binary

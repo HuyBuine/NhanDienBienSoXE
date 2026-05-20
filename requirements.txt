@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+ultralytics
+paddleocr
+paddlepaddle
+opencv-python
+numpy
+pandas
+imageio-ffmpeg
+Pillow
+tqdm
+pymongo

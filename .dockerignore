@@ -1,0 +1,13 @@
+venv/
+app/frontend/node_modules/
+data/
+outputs/
+runs/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.git/
+*.zip
+generate_report*.py
+build_report.py

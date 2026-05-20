@@ -1,0 +1,12 @@
+models:
+  vehicle: models/yolov8n.pt
+  plate: models/plate_yolo.pt
+  ocr: models/ocr_crnn.pth
+
+data:
+  samples: data/samples
+  videos: data/videos
+  output: data/output
+
+configs:
+  plate_data: configs/data_plate.yaml

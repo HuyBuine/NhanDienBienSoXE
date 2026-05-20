@@ -1,0 +1,13 @@
+thresholds:
+  vehicle_conf: 0.25
+  plate_conf: 0.25
+  ocr_conf: 0.3
+
+pipeline:
+  use_paddleocr: true
+  max_plate_per_frame: 10
+
+video:
+  save_output: true
+  draw_bbox: true
+  show_fps: true
