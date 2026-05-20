@@ -1,12 +1,3 @@
----
-title: Vietnamese License Plate Recognition
-emoji: 🚗
-colorFrom: blue
-colorTo: green
-sdk: docker
-app_port: 7860
-pinned: false
----
 
 # Nhận Diện Biển Số Xe Việt Nam
 
@@ -24,16 +15,13 @@ Tích hợp hệ thống thu phí tự động (ETC) kết nối ESP32 điều k
 
 ## Tech Stack
 
-| Layer | Công nghệ |
-|-------|-----------|
-| ML / CV | YOLOv8n (ultralytics), PaddleOCR PP-OCRv5, OpenCV |
-| Backend | FastAPI + uvicorn (Python 3.10) |
-| Frontend | React 18 + Vite |
-| Database | MongoDB (xe đăng ký, giao dịch, trạng thái cổng) |
-| Hardware | ESP32 + Servo SG90 + LED + Buzzer |
+ML / CV: YOLOv8n (ultralytics), PaddleOCR PP-OCRv5, OpenCV
+Backend: FastAPI + uvicorn (Python 3.10)
+Frontend: React 18 + Vite
+Database: MongoDB (xe đăng ký, giao dịch, trạng thái cổng)
+Hardware: ESP32 + Servo SG90 + LED + Buzzer
 
 ## Yêu cầu hệ thống
-
 - Python 3.10+
 - MongoDB *(tùy chọn — chỉ cần cho tính năng ETC)*
 - Node.js 18+ *(chỉ cần nếu muốn chỉnh sửa frontend)*
